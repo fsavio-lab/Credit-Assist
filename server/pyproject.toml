@@ -1,0 +1,31 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "Enterprise FastAPI backend with Beanie, JWT, RBAC, OCR"
+authors = [{ name = "Savio Fernando", email = "fsavio27@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic[email]",
+    "beanie",
+    "motor",
+    "python-dotenv",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "pytesseract",
+    "pillow",
+    "faust-streaming",
+    "aiokafka",
+    "langgraph",
+    "coloredlogs>=15.0.1",
+    "python-multipart>=0.0.20",
+]
+
+[tool.uv]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.5.0",
+]
+# optional: lock file location
